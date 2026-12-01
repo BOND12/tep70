@@ -2268,43 +2268,43 @@
   "images": [
     {
       "name": "krysha",
-      "uri": "textures\\krysha.ktx2"
+      "uri": "textures/krysha.ktx2"
     },
     {
       "name": "telega_r",
-      "uri": "textures\\telega_r.ktx2"
+      "uri": "textures/telega_r.ktx2"
     },
     {
       "name": "kp",
-      "uri": "textures\\kp.ktx2"
+      "uri": "textures/kp.ktx2"
     },
     {
       "name": "detali_emis",
-      "uri": "textures\\detali_emis.ktx2"
+      "uri": "textures/detali_emis.ktx2"
     },
     {
       "name": "detali",
-      "uri": "textures\\detali.ktx2"
+      "uri": "textures/detali.ktx2"
     },
     {
       "name": "kzov",
-      "uri": "textures\\kzov.ktx2"
+      "uri": "textures/kzov.ktx2"
     },
     {
       "name": "sa-3",
-      "uri": "textures\\sa-3.ktx2"
+      "uri": "textures/sa-3.ktx2"
     },
     {
       "name": "Display_number",
-      "uri": "textures\\Display_number.ktx2"
+      "uri": "textures/Display_number.ktx2"
     },
     {
       "name": "steklo_kab",
-      "uri": "textures\\steklo_kab.ktx2"
+      "uri": "textures/steklo_kab.ktx2"
     },
     {
       "name": "kzov_emis",
-      "uri": "textures\\kzov_emis.ktx2"
+      "uri": "textures/kzov_emis.ktx2"
     }
   ],
   "materials": [

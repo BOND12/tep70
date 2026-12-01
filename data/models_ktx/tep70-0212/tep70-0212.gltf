@@ -43955,263 +43955,263 @@
   "images": [
     {
       "name": "tep70_bch_212_albedo_opacity.dds-tep70_bch_212_albedo_opacity.dds",
-      "uri": "textures\\tep70_bch_212_albedo_opacity.dds-tep70_bch_212_albedo_opacity.dds.ktx2"
+      "uri": "textures/tep70_bch_212_albedo_opacity.dds-tep70_bch_212_albedo_opacity.dds.ktx2"
     },
     {
       "name": "tep70_bez_zaklepok_metal_gloss_ao.dds",
-      "uri": "textures\\tep70_bez_zaklepok_metal_gloss_ao.dds.ktx2"
+      "uri": "textures/tep70_bez_zaklepok_metal_gloss_ao.dds.ktx2"
     },
     {
       "name": "lamp_BF_emis",
-      "uri": "textures\\lamp_BF_emis.ktx2"
+      "uri": "textures/lamp_BF_emis.ktx2"
     },
     {
       "name": "lamp_normal",
-      "uri": "textures\\lamp_normal.ktx2"
+      "uri": "textures/lamp_normal.ktx2"
     },
     {
       "name": "lamp_occlusionRoughnessMetallic",
-      "uri": "textures\\lamp_occlusionRoughnessMetallic.ktx2"
+      "uri": "textures/lamp_occlusionRoughnessMetallic.ktx2"
     },
     {
       "name": "lamp_baseColor",
-      "uri": "textures\\lamp_baseColor.ktx2"
+      "uri": "textures/lamp_baseColor.ktx2"
     },
     {
       "name": "alsn",
-      "uri": "textures\\alsn.ktx2"
+      "uri": "textures/alsn.ktx2"
     },
     {
       "name": "stol.jpg",
-      "uri": "textures\\stol.jpg.ktx2"
+      "uri": "textures/stol.jpg.ktx2"
     },
     {
       "name": "pult.jpg",
-      "uri": "textures\\pult.jpg.ktx2"
+      "uri": "textures/pult.jpg.ktx2"
     },
     {
       "name": "unb.jpg",
-      "uri": "textures\\unb.jpg.ktx2"
+      "uri": "textures/unb.jpg.ktx2"
     },
     {
       "name": "pult",
-      "uri": "textures\\pult.ktx2"
+      "uri": "textures/pult.ktx2"
     },
     {
       "name": "EPK150_N",
-      "uri": "textures\\EPK150_N.ktx2"
+      "uri": "textures/EPK150_N.ktx2"
     },
     {
       "name": "EPK150_RGBA",
-      "uri": "textures\\EPK150_RGBA.ktx2"
+      "uri": "textures/EPK150_RGBA.ktx2"
     },
     {
       "name": "EPK150_ORM",
-      "uri": "textures\\EPK150_ORM.ktx2"
+      "uri": "textures/EPK150_ORM.ktx2"
     },
     {
       "name": "lt_mega3",
-      "uri": "textures\\lt_mega3.ktx2"
+      "uri": "textures/lt_mega3.ktx2"
     },
     {
       "name": "und",
-      "uri": "textures\\und.ktx2"
+      "uri": "textures/und.ktx2"
     },
     {
       "name": "stz_kb2.jpg",
-      "uri": "textures\\stz_kb2.jpg.ktx2"
+      "uri": "textures/stz_kb2.jpg.ktx2"
     },
     {
       "name": "sb1.jpg",
-      "uri": "textures\\sb1.jpg.ktx2"
+      "uri": "textures/sb1.jpg.ktx2"
     },
     {
       "name": "st_kb2.jpg",
-      "uri": "textures\\st_kb2.jpg.ktx2"
+      "uri": "textures/st_kb2.jpg.ktx2"
     },
     {
       "name": "pribory.jpg",
-      "uri": "textures\\pribory.jpg.ktx2"
+      "uri": "textures/pribory.jpg.ktx2"
     },
     {
       "name": "windows.tga-windows.tga",
-      "uri": "textures\\windows.tga-windows.tga.ktx2"
+      "uri": "textures/windows.tga-windows.tga.ktx2"
     },
     {
       "name": "EPT_lamps_emis",
-      "uri": "textures\\EPT_lamps_emis.ktx2"
+      "uri": "textures/EPT_lamps_emis.ktx2"
     },
     {
       "name": "EPT_lamps",
-      "uri": "textures\\EPT_lamps.ktx2"
+      "uri": "textures/EPT_lamps.ktx2"
     },
     {
       "name": "cab_lamp_2_emis",
-      "uri": "textures\\cab_lamp_2_emis.ktx2"
+      "uri": "textures/cab_lamp_2_emis.ktx2"
     },
     {
       "name": "cab_lamp_2",
-      "uri": "textures\\cab_lamp_2.ktx2"
+      "uri": "textures/cab_lamp_2.ktx2"
     },
     {
       "name": "PSS_normal",
-      "uri": "textures\\PSS_normal.ktx2"
+      "uri": "textures/PSS_normal.ktx2"
     },
     {
       "name": "PSS_occlusionRoughnessMetallic",
-      "uri": "textures\\PSS_occlusionRoughnessMetallic.ktx2"
+      "uri": "textures/PSS_occlusionRoughnessMetallic.ktx2"
     },
     {
       "name": "PSS_baseColor",
-      "uri": "textures\\PSS_baseColor.ktx2"
+      "uri": "textures/PSS_baseColor.ktx2"
     },
     {
       "name": "PSS_lamp_emis",
-      "uri": "textures\\PSS_lamp_emis.ktx2"
+      "uri": "textures/PSS_lamp_emis.ktx2"
     },
     {
       "name": "_SKOR",
-      "uri": "textures\\_SKOR.ktx2"
+      "uri": "textures/_SKOR.ktx2"
     },
     {
       "name": "Skor_SL2m",
-      "uri": "textures\\Skor_SL2m.ktx2"
+      "uri": "textures/Skor_SL2m.ktx2"
     },
     {
       "name": "pult",
-      "uri": "textures\\pult.ktx2"
+      "uri": "textures/pult.ktx2"
     },
     {
       "name": "pribory_emis",
-      "uri": "textures\\pribory_emis.ktx2"
+      "uri": "textures/pribory_emis.ktx2"
     },
     {
       "name": "pom_gauges_2_emis",
-      "uri": "textures\\pom_gauges_2_emis.ktx2"
+      "uri": "textures/pom_gauges_2_emis.ktx2"
     },
     {
       "name": "pom_gauges_2",
-      "uri": "textures\\pom_gauges_2.ktx2"
+      "uri": "textures/pom_gauges_2.ktx2"
     },
     {
       "name": "control_lamps_emis",
-      "uri": "textures\\control_lamps_emis.ktx2"
+      "uri": "textures/control_lamps_emis.ktx2"
     },
     {
       "name": "unb",
-      "uri": "textures\\unb.ktx2"
+      "uri": "textures/unb.ktx2"
     },
     {
       "name": "EDT_lamps_emis",
-      "uri": "textures\\EDT_lamps_emis.ktx2"
+      "uri": "textures/EDT_lamps_emis.ktx2"
     },
     {
       "name": "EDT_lamps",
-      "uri": "textures\\EDT_lamps.ktx2"
+      "uri": "textures/EDT_lamps.ktx2"
     },
     {
       "name": "rukava.png-rukava.png",
-      "uri": "textures\\rukava.png-rukava.png.ktx2"
+      "uri": "textures/rukava.png-rukava.png.ktx2"
     },
     {
       "name": "trolley_lamp_emis",
-      "uri": "textures\\trolley_lamp_emis.ktx2"
+      "uri": "textures/trolley_lamp_emis.ktx2"
     },
     {
       "name": "trolley_lamp",
-      "uri": "textures\\trolley_lamp.ktx2"
+      "uri": "textures/trolley_lamp.ktx2"
     },
     {
       "name": "pribory",
-      "uri": "textures\\pribory.ktx2"
+      "uri": "textures/pribory.ktx2"
     },
     {
       "name": "windows-windows.tga",
-      "uri": "textures\\windows-windows.tga.ktx2"
+      "uri": "textures/windows-windows.tga.ktx2"
     },
     {
       "name": "und.jpg",
-      "uri": "textures\\und.jpg.ktx2"
+      "uri": "textures/und.jpg.ktx2"
     },
     {
       "name": "tep70_0545_albedo_opacity.dds-tep70_0545_albedo_opacity.dds",
-      "uri": "textures\\tep70_0545_albedo_opacity.dds-tep70_0545_albedo_opacity.dds.ktx2"
+      "uri": "textures/tep70_0545_albedo_opacity.dds-tep70_0545_albedo_opacity.dds.ktx2"
     },
     {
       "name": "tep70_0545_metal_gloss_ao.dds",
-      "uri": "textures\\tep70_0545_metal_gloss_ao.dds.ktx2"
+      "uri": "textures/tep70_0545_metal_gloss_ao.dds.ktx2"
     },
     {
       "name": "tep70_0049_metal_gloss_ao.dds",
-      "uri": "textures\\tep70_0049_metal_gloss_ao.dds.ktx2"
+      "uri": "textures/tep70_0049_metal_gloss_ao.dds.ktx2"
     },
     {
       "name": "tep70_0049_albedo_opacity.dds-tep70_0049_albedo_opacity.dds",
-      "uri": "textures\\tep70_0049_albedo_opacity.dds-tep70_0049_albedo_opacity.dds.ktx2"
+      "uri": "textures/tep70_0049_albedo_opacity.dds-tep70_0049_albedo_opacity.dds.ktx2"
     },
     {
       "name": "tep70_0049_metal_gloss_ao.dds",
-      "uri": "textures\\tep70_0049_metal_gloss_ao.dds-1.ktx2"
+      "uri": "textures/tep70_0049_metal_gloss_ao.dds-1.ktx2"
     },
     {
       "name": "mega3.jpg",
-      "uri": "textures\\mega3.jpg.ktx2"
+      "uri": "textures/mega3.jpg.ktx2"
     },
     {
       "name": "Radio_N",
-      "uri": "textures\\Radio_N.ktx2"
+      "uri": "textures/Radio_N.ktx2"
     },
     {
       "name": "Radio_RGBA",
-      "uri": "textures\\Radio_RGBA.ktx2"
+      "uri": "textures/Radio_RGBA.ktx2"
     },
     {
       "name": "Radio_ORM",
-      "uri": "textures\\Radio_ORM.ktx2"
+      "uri": "textures/Radio_ORM.ktx2"
     },
     {
       "name": "dah_normal",
-      "uri": "textures\\dah_normal.ktx2"
+      "uri": "textures/dah_normal.ktx2"
     },
     {
       "name": "dah_albedo",
-      "uri": "textures\\dah_albedo.ktx2"
+      "uri": "textures/dah_albedo.ktx2"
     },
     {
       "name": "dah_parameter",
-      "uri": "textures\\dah_parameter.ktx2"
+      "uri": "textures/dah_parameter.ktx2"
     },
     {
       "name": "LIST.jpg",
-      "uri": "textures\\LIST.jpg.ktx2"
+      "uri": "textures/LIST.jpg.ktx2"
     },
     {
       "name": "T70_K.jpg",
-      "uri": "textures\\T70_K.jpg.ktx2"
+      "uri": "textures/T70_K.jpg.ktx2"
     },
     {
       "name": "dysel",
-      "uri": "textures\\dysel.ktx2"
+      "uri": "textures/dysel.ktx2"
     },
     {
       "name": "Spotlight_emis",
-      "uri": "textures\\Spotlight_emis.ktx2"
+      "uri": "textures/Spotlight_emis.ktx2"
     },
     {
       "name": "VVK_Panels",
-      "uri": "textures\\VVK_Panels.ktx2"
+      "uri": "textures/VVK_Panels.ktx2"
     },
     {
       "name": "tep70_bch_212_albedo_opacity-tep70_bch_212_albedo_opacity.dds",
-      "uri": "textures\\tep70_bch_212_albedo_opacity-tep70_bch_212_albedo_opacity.dds.ktx2"
+      "uri": "textures/tep70_bch_212_albedo_opacity-tep70_bch_212_albedo_opacity.dds.ktx2"
     },
     {
       "name": "tep70_bez_zaklepok_metal_gloss_ao",
-      "uri": "textures\\tep70_bez_zaklepok_metal_gloss_ao.ktx2"
+      "uri": "textures/tep70_bez_zaklepok_metal_gloss_ao.ktx2"
     },
     {
       "name": "rukava1.png-Image",
-      "uri": "textures\\rukava1.png-Image.ktx2"
+      "uri": "textures/rukava1.png-Image.ktx2"
     }
   ],
   "materials": [

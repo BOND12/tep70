@@ -9402,35 +9402,35 @@
   "images": [
     {
       "name": "_367",
-      "uri": "textures\\_367.ktx2"
+      "uri": "textures/_367.ktx2"
     },
     {
       "name": "alsn",
-      "uri": "textures\\alsn.ktx2"
+      "uri": "textures/alsn.ktx2"
     },
     {
       "name": "pult",
-      "uri": "textures\\pult.ktx2"
+      "uri": "textures/pult.ktx2"
     },
     {
       "name": "_254_395",
-      "uri": "textures\\_254_395.ktx2"
+      "uri": "textures/_254_395.ktx2"
     },
     {
       "name": "_EPK",
-      "uri": "textures\\_EPK.ktx2"
+      "uri": "textures/_EPK.ktx2"
     },
     {
       "name": "KON",
-      "uri": "textures\\KON.ktx2"
+      "uri": "textures/KON.ktx2"
     },
     {
       "name": "CAB",
-      "uri": "textures\\CAB.ktx2"
+      "uri": "textures/CAB.ktx2"
     },
     {
       "name": "_SKOR",
-      "uri": "textures\\_SKOR.ktx2"
+      "uri": "textures/_SKOR.ktx2"
     }
   ],
   "materials": [
